@@ -1,6 +1,6 @@
 {
   "name": "railway-force-start",
-  "version": "1.0.0",
+  "version": "1.0.0", 
   "private": true,
   "scripts": {
     "install": "cd backend && npm install",
